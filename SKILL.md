@@ -1,37 +1,36 @@
 ---
-name: skill-reviewer
-description: Review and improve Claude skills based on Anthropic's official best practices and progressive disclosure principles. Use when auditing existing skills, improving skill quality, ensuring compliance with standards, or helping users create better skills. Triggers on requests involving skill review, skill audit, skill improvement, skill quality check, 技能审查, 技能优化, or 渐进式披露.
+name: skill-optimizer
+description: Optimize and improve Claude skills based on Anthropic's official best practices and progressive disclosure principles. Use when auditing existing skills, improving skill quality, ensuring compliance with standards, or helping users create better skills. Triggers on requests involving skill optimization, skill review, skill audit, skill improvement, or skill quality check.
 version: 1.0.0
 ---
 
-# Skill Reviewer
+# Skill Optimizer
 
-Review and improve Claude skills based on Anthropic's official standards and progressive disclosure architecture.
+Optimize and improve Claude skills based on Anthropic's official standards and progressive disclosure architecture.
 
 ## Trigger Conditions
 
 Activate when user:
-- Asks to review or audit a skill
+- Asks to optimize, review, or audit a skill
 - Wants to improve an existing skill
 - Is creating a new skill and wants guidance
-- Mentions "skill quality", "skill standards", "skill best practices"
-- Mentions "技能审查", "技能优化", "渐进式披露"
+- Mentions "skill quality", "skill standards", "skill best practices", "skill optimization"
 
-## Review Workflow
+## Optimization Workflow
 
 ### Step 1: Identify Target Skill
 
-Ask user which skill to review, or identify from context.
+Ask user which skill to optimize, or identify from context.
 
 ```
-🔍 Skill Review 启动
+🔍 Skill Optimization Started
 
-请提供要审查的技能:
-1. 指定技能路径 (如 .claude/skills/my-skill/)
-2. 粘贴 SKILL.md 内容
-3. 审查当前目录下所有技能
+Please provide the skill to optimize:
+1. Specify skill path (e.g. .claude/skills/my-skill/)
+2. Paste SKILL.md content
+3. Optimize all skills in current directory
 
-请选择: (1/2/3)
+Choose: (1/2/3)
 ```
 
 ### Step 2: Load and Analyze
@@ -58,7 +57,7 @@ Run through the quality checklist in [CHECKLIST.md](references/checklist.md).
 7. Security (5%)
 8. Testability (5%)
 
-### Step 4: Generate Review Report
+### Step 4: Generate Optimization Report
 
 Output a structured report following [REPORT_FORMAT.md](references/report_format.md).
 
@@ -72,15 +71,15 @@ Output a structured report following [REPORT_FORMAT.md](references/report_format
 ### Step 5: Offer Improvement Options
 
 ```
-📋 审查完成
+📋 Optimization Complete
 
-💡 下一步:
-1. 自动修复关键问题
-2. 查看详细改进建议
-3. 生成优化后的 SKILL.md
-4. 审查其他技能
+Next steps:
+1. Auto-fix critical issues
+2. View detailed improvement suggestions
+3. Generate optimized SKILL.md
+4. Optimize other skills
 
-请选择: (1/2/3/4)
+Choose: (1/2/3/4)
 ```
 
 **If user chooses 1:** Apply automatic fixes for critical issues
@@ -92,10 +91,10 @@ Output a structured report following [REPORT_FORMAT.md](references/report_format
 
 | Command | Action |
 |---------|--------|
-| "审查 {skill-name}" | Review specific skill |
-| "审查所有技能" | Review all skills in .claude/skills/ |
-| "优化 {skill-name}" | Generate optimized version |
-| "检查渐进式披露" | Focus on progressive disclosure issues |
+| "Optimize {skill-name}" | Optimize specific skill |
+| "Optimize all skills" | Optimize all skills in .claude/skills/ |
+| "Generate optimized {skill-name}" | Generate optimized version |
+| "Check progressive disclosure" | Focus on progressive disclosure issues |
 
 ## Reference Documents
 

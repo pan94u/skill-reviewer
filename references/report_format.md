@@ -1,175 +1,175 @@
-# Skill Review Report Format
+# Skill Optimization Report Format
 
-Use this format when generating skill review reports.
+Use this format when generating skill optimization reports.
 
 ## Report Template
 
 ```markdown
-# Skill Review Report
+# Skill Optimization Report
 
-## 基本信息
+## Basic Info
 
-| 项目 | 内容 |
-|------|------|
+| Item | Content |
+|------|---------|
 | Skill Name | {skill_name} |
-| Review Date | {date} |
-| Reviewer | Claude Skill Reviewer |
+| Optimization Date | {date} |
+| Optimizer | Claude Skill Optimizer |
 | Overall Score | {score}/100 |
 | Rating | {Excellent/Good/Acceptable/Poor/Failing} |
 
-## 执行摘要
+## Executive Summary
 
 {2-3 sentences summarizing the skill's purpose, strengths, and main issues}
 
-## 评分详情
+## Scoring Details
 
-### 1. 结构 (Structure) - {score}/15
+### 1. Structure - {score}/15
 
-| 检查项 | 状态 | 说明 |
-|--------|------|------|
+| Check Item | Status | Notes |
+|------------|--------|-------|
 | YAML frontmatter | ✅/⚠️/❌ | {brief note} |
 | name field | ✅/⚠️/❌ | {brief note} |
 | description field | ✅/⚠️/❌ | {brief note} |
 | Directory structure | ✅/⚠️/❌ | {brief note} |
 | File organization | ✅/⚠️/❌ | {brief note} |
 
-### 2. 渐进式披露 (Progressive Disclosure) - {score}/20
+### 2. Progressive Disclosure - {score}/20
 
-| 检查项 | 状态 | 说明 |
-|--------|------|------|
+| Check Item | Status | Notes |
+|------------|--------|-------|
 | Level 1 metadata | ✅/⚠️/❌ | {brief note} |
 | Level 2 body | ✅/⚠️/❌ | {brief note} |
 | Level 3 resources | ✅/⚠️/❌ | {brief note} |
 | Reference linking | ✅/⚠️/❌ | {brief note} |
 
-### 3. 内容质量 (Content Quality) - {score}/20
+### 3. Content Quality - {score}/20
 
-| 检查项 | 状态 | 说明 |
-|--------|------|------|
+| Check Item | Status | Notes |
+|------------|--------|-------|
 | Instructions clarity | ✅/⚠️/❌ | {brief note} |
 | Examples quality | ✅/⚠️/❌ | {brief note} |
 | Workflow structure | ✅/⚠️/❌ | {brief note} |
 
-### 4. 自由度 (Degrees of Freedom) - {score}/10
+### 4. Degrees of Freedom - {score}/10
 
-| 检查项 | 状态 | 说明 |
-|--------|------|------|
+| Check Item | Status | Notes |
+|------------|--------|-------|
 | Appropriate specificity | ✅/⚠️/❌ | {brief note} |
 | Flexibility balance | ✅/⚠️/❌ | {brief note} |
 
-### 5. 单一职责 (Single Responsibility) - {score}/15
+### 5. Single Responsibility - {score}/15
 
-| 检查项 | 状态 | 说明 |
-|--------|------|------|
+| Check Item | Status | Notes |
+|------------|--------|-------|
 | Clear focus | ✅/⚠️/❌ | {brief note} |
 | Scope appropriateness | ✅/⚠️/❌ | {brief note} |
 | Composability | ✅/⚠️/❌ | {brief note} |
 
-### 6. 用户决策点 (User Decision Points) - {score}/10
+### 6. User Decision Points - {score}/10
 
-| 检查项 | 状态 | 说明 |
-|--------|------|------|
+| Check Item | Status | Notes |
+|------------|--------|-------|
 | Decision points exist | ✅/⚠️/❌/N/A | {brief note} |
 | Options clarity | ✅/⚠️/❌/N/A | {brief note} |
 | Recommendations provided | ✅/⚠️/❌/N/A | {brief note} |
 
-### 7. 安全性 (Security) - {score}/5
+### 7. Security - {score}/5
 
-| 检查项 | 状态 | 说明 |
-|--------|------|------|
+| Check Item | Status | Notes |
+|------------|--------|-------|
 | Script safety | ✅/⚠️/❌/N/A | {brief note} |
 | Tool restrictions | ✅/⚠️/❌/N/A | {brief note} |
 
-### 8. 可测试性 (Testability) - {score}/5
+### 8. Testability - {score}/5
 
-| 检查项 | 状态 | 说明 |
-|--------|------|------|
+| Check Item | Status | Notes |
+|------------|--------|-------|
 | Scripts tested | ✅/⚠️/❌/N/A | {brief note} |
 | Real-world validation | ✅/⚠️/❌/N/A | {brief note} |
 
-## 主要问题
+## Main Issues
 
-### Critical Issues (必须修复)
+### Critical Issues (Must Fix)
 
 {List critical issues that must be fixed before use}
 
 1. **{Issue Title}**
-   - 问题: {description}
-   - 影响: {impact}
-   - 建议: {recommendation}
+   - Problem: {description}
+   - Impact: {impact}
+   - Recommendation: {recommendation}
 
-### High Priority Issues (尽快修复)
+### High Priority Issues (Fix Soon)
 
 {List high priority issues}
 
 1. **{Issue Title}**
-   - 问题: {description}
-   - 建议: {recommendation}
+   - Problem: {description}
+   - Recommendation: {recommendation}
 
-### Medium Priority Issues (建议改进)
+### Medium Priority Issues (Suggested Improvements)
 
 {List medium priority issues}
 
 1. **{Issue Title}**
-   - 问题: {description}
-   - 建议: {recommendation}
+   - Problem: {description}
+   - Recommendation: {recommendation}
 
-## 改进建议
+## Improvement Suggestions
 
-### 立即行动 (Quick Wins)
+### Quick Wins
 
 {List quick improvements that can be made immediately}
 
 1. {Improvement 1}
 2. {Improvement 2}
 
-### 结构优化 (Structural Improvements)
+### Structural Improvements
 
 {List structural changes recommended}
 
 1. {Improvement 1}
 2. {Improvement 2}
 
-### 渐进式披露优化 (Progressive Disclosure Improvements)
+### Progressive Disclosure Improvements
 
 {List progressive disclosure improvements}
 
 1. {Improvement 1}
 2. {Improvement 2}
 
-### 用户决策点优化 (Decision Point Improvements)
+### Decision Point Improvements
 
 {List decision point improvements if applicable}
 
 1. {Improvement 1}
 2. {Improvement 2}
 
-## 优化后的示例
+## Optimized Example
 
 {If applicable, provide a rewritten example of a key section}
 
-### Before (优化前)
+### Before
 
 ```markdown
 {original content}
 ```
 
-### After (优化后)
+### After
 
 ```markdown
 {improved content}
 ```
 
-## 总结
+## Summary
 
-| 维度 | 当前状态 | 目标状态 |
-|------|----------|----------|
-| 结构 | {status} | {target} |
-| 渐进式披露 | {status} | {target} |
-| 内容质量 | {status} | {target} |
-| 用户决策点 | {status} | {target} |
+| Dimension | Current State | Target State |
+|-----------|---------------|--------------|
+| Structure | {status} | {target} |
+| Progressive Disclosure | {status} | {target} |
+| Content Quality | {status} | {target} |
+| User Decision Points | {status} | {target} |
 
-**下一步行动**: {1-2 sentences on recommended next steps}
+**Next Steps**: {1-2 sentences on recommended next steps}
 ```
 
 ## Scoring Weights
